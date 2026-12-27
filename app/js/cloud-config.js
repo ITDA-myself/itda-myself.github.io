@@ -5,5 +5,5 @@ window.ITDA_CLOUD = {
   url: "https://aemxlncjexghzpckdsct.supabase.co",
   key: "sb_publishable_i40UdifjLPD8G9gpey-06A_C5Fkunt7",
   // GitHub Pages 주소(예: https://아이디.github.io/저장소이름/) — 선생님 화면에 보여 줄 링크를 만들 때 써요
-  site: "https://sieun-00.github.io/itda-dishwashing/"
+  site: "https://itda-myself.github.io/"
 };
